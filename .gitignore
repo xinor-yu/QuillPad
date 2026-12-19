@@ -1,0 +1,22 @@
+# 构建产物
+/build/
+/dist/
+/out/
+*.user
+*.suo
+*.VC.db
+.vs/
+CMakeUserPresets.json
+
+# 测试/基准生成物
+/tests/fixtures/perf/
+/tests/fixtures/encoding-matrix/
+/tests/fixtures/binary-sample.dat
+/tests/fixtures/mixed-eol.txt
+/tests/fixtures/gb18030-sample.txt
+build/
+screenshot*.png
+gui-check*.png
+
+# 日志
+*.log
